@@ -1,7 +1,7 @@
 Bem vindo a Wiki do DioceseConnect, aqui você encontrará as informações necessárias para entender melhor este projeto.
 Uma lista de coisas que você pode encontrar aqui nesta Wiki.
 
-* [O que é o DioceseConnect](https://github.com/InterCartolol/cartolol/wiki/Sobre-o-Cartolol)
+* [O que é o DioceseConnect](https://github.com/PedroLAC/InterDiocese/wiki/Sobre-o-DioceseConnect)
 * [Qual é o objetivo do DioceseConnect](https://github.com/InterCartolol/cartolol/wiki/Objetivos)
 * [Quais tecnologias foram utilizadas](https://github.com/InterCartolol/cartolol/wiki/Tecnologias-e-t%C3%A9cnicas-utilizadas)
 * [Imagens da aplicação](https://github.com/InterCartolol/cartolol/wiki/Imagens-da-aplica%C3%A7%C3%A3o)
