@@ -8,4 +8,4 @@ Nesta página estaremos explicando melhor as tecnologias que foram escolhidas pa
 > * [React Native](https://github.com/PedroLAC/InterDiocese/wiki/React-Native)
 
 ### Documentação Api
-> * [APIs](https://github.com/PedroLAC/InterDiocese/wiki/React-Native)
+> * [APIs](https://documenter.getpostman.com/view/31469136/2s9YeG5r9M)
