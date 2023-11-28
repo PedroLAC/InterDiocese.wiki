@@ -1,3 +1,4 @@
+## Geral: 
 ● O aplicativo deve realizar uma requisição à API da Diocese na tela inicial para obter informações atualizadas sobre as paróquias.
 
 ● Através do endereço das paróquias retornado pela API, deve fazer uma requisição para a API de geolocalização do Google para coletar as coordenadas das paróquias.
