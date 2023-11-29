@@ -16,5 +16,5 @@ Expo (versão 49.0.15): É uma ferramenta e plataforma que simplifica o desenvol
 React Native Maps (1.7.1): Biblioteca que facilita a integração de mapas interativos em aplicativos móveis. Desenvolvida para simplificar a inclusão de mapas em plataformas iOS e Android. Ela possui uma interface para a exibição de mapas, marcações personalizadas, interações de usuário e integração com serviços de mapas, como Google Maps.
 Cheerio (1.0.0-rc.4): Biblioteca para analisar e manipular dados HTML no ambiente backend. Proporciona uma sintaxe semelhante à do jQuery, simplificando a manipulação de documentos HTML, permitindo usar seletores para navegar e extrair informações de uma página da web. No caso do projeto foi utilizado para extrair as informações do html retornado pela API da Diocese.
 
-### JUSTIFICATIVA
+### Justificativa
 A escolha dessas tecnologias levou em consideração a familiaridade da equipe, suporte à plataforma e requisitos de desempenho. Nosso grupo já possui o conhecimento prévio de JavaScript e React, portanto possuímos uma certa facilidade em implementar a aplicação com estas ferramentas. Os requisitos de desempenho são atendidos pelo React Native, que usa componentes nativos do sistema operacional.
