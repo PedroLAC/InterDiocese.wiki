@@ -13,7 +13,7 @@ O aplicativo manipula principalmente dados relacionados às paróquias da Dioces
 
 * **Dados armazenados ou acessados no smartphone:** São armazenados no aparelho do usuário um vetor de paróquias favoritadas e uma de últimas paróquias acessada, sendo que as duas possuem a mesma estrutura, apenas alterando a chave (_favoritos_ e _histórico_).
 
-
+![Paroquias Armazenadas](https://i.imgur.com/CVxhIJ6.png)
 
 **Obs.:** O atributo fulltext está com “Conteúdo extraído das tags html” pois é uma string contendo todo o conteúdo extraído do html retornado da API da Diocese. Portanto, precisamos utilizar quebras de linhas para separar as informações, sendo assim uma string enorme, impossibilitando caber numa foto objetiva.
 
