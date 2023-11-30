@@ -1,4 +1,4 @@
-Bem vindo a Wiki do DioceseConnect, aqui você encontrará as informações necessárias para entender melhor este projeto.
+Bem vindo a Wiki do Diocese Maps, aqui você encontrará as informações necessárias para entender melhor este projeto.
 Uma lista de coisas que você pode encontrar aqui nesta Wiki.
 
 * [O que é o DioceseConnect](https://github.com/PedroLAC/InterDiocese/wiki/Sobre-o-DioceseConnect)
