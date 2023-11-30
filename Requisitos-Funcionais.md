@@ -7,8 +7,6 @@
 
 ● Deve receber notificações sobre eventos da Diocese de Santos.
 
-Tela inicial 
-
 ## Tela Home:
 
 ● Deve exibir um mapa interativo com marcadores representando as localizações das paróquias obtidas da API, um ponto marcando a localização do usuário e um botão para poder centralizar o mapa com a localização do usuário.
