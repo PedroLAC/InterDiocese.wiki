@@ -4,6 +4,9 @@
 ● Através do endereço das paróquias retornado pela API, deve fazer uma requisição para a API de geolocalização do Google para coletar as coordenadas das paróquias.
 
 ● O aplicativo deve ser capaz de armazenar localmente as paróquias Favoritas e as últimas paróquias acessadas.
+
+● Deve receber notificações sobre eventos da Diocese de Santos.
+
 Tela inicial 
 
 ## Tela Home:
