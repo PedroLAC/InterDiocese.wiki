@@ -1,7 +1,7 @@
 Bem vindo a Wiki do Diocese Maps, aqui você encontrará as informações necessárias para entender melhor este projeto.
 Uma lista de coisas que você pode encontrar aqui nesta Wiki.
 
-* [O que é o Diocese Maps](https://github.com/PedroLAC/InterDiocese/wiki/Sobre-o-DioceseConnect)
+* [O que é o Diocese Maps](https://github.com/PedroLAC/InterDiocese/wiki/Sobre-o-Diocese-Maps)
 * [Qual é o objetivo do Diocese Maps](https://github.com/PedroLAC/InterDiocese/wiki/Objetivos)
 * [Quais tecnologias foram utilizadas](https://github.com/PedroLAC/InterDiocese/wiki/Tecnologias-e-t%C3%A9cnicas-utilizadas)
 * [Imagens da interface do usuário](https://github.com/PedroLAC/InterDiocese/wiki/Interface-Do-Usu%C3%A1rio)
