@@ -19,3 +19,14 @@ Na tela inicial, a disposição, ícone dos marcadores no mapa e a lista de par�
 
 ![img4](https://i.imgur.com/ssAXNzA.png)
 ![img5](https://i.imgur.com/XVpiXPd.png)
+
+## Plataforma Expo Push Notifications Service
+
+![Plataforma Expo Push Notifications](https://imgur.com/tEmaYzp)
+
+## Notificação de evento
+
+![Notificação de evento](https://imgur.com/BLzSjkU)
+
+
+
