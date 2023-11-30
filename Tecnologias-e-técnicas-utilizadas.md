@@ -1,4 +1,4 @@
-Nesta página estaremos explicando melhor as tecnologias que foram escolhidas para a criação do Cartolol.
+Nesta página estaremos explicando melhor as tecnologias que foram escolhidas para a criação do Diocese Maps.
 
 ### Requisitos 
 > * [Funcionais](https://github.com/PedroLAC/InterDiocese/wiki/Requisitos-Funcionais)
