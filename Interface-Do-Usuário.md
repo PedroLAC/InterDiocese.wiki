@@ -22,11 +22,11 @@ Na tela inicial, a disposição, ícone dos marcadores no mapa e a lista de par�
 
 ## Plataforma Expo Push Notifications Service
 
-![Plataforma Expo Push Notifications](https://imgur.com/tEmaYzp)
+![Plataforma EPNS](https://i.imgur.com/tEmaYzp.png)
 
 ## Notificação de evento
 
-![Notificação de evento](https://imgur.com/BLzSjkU)
+![Notificação de evento](https://i.imgur.com/BLzSjkU.png)
 
 
 
